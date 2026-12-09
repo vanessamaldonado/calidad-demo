@@ -26,3 +26,5 @@ jobs:
 
       - name: Archivos del proyecto
         run: ls -la
+      - name: Paso con error
+        run: comando-inventado
