@@ -1,0 +1,28 @@
+name: Información del proyecto
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  informacion:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Quién y cómo
+        run: echo "Lanzado por ${{ github.actor }} con el evento ${{ github.event_name }}"
+
+      - name: Rama y commit
+        run: |
+          echo "Rama: ${{ github.ref_name }}"
+          echo "Commit: ${{ github.sha }}"
+
+      - name: Versiones
+        run: |
+          node --version
+          npm --version
+
+      - name: Archivos del proyecto
+        run: ls -la
