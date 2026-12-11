@@ -1,7 +1,7 @@
 // Carrito de la compra de la tienda TechNova
 import { formatearPrecio } from "./utilidades.js";
 
-const IVA = 0.12;
+const IVA = 0.21;
 
 function crearCarrito() {
   return { lineas: [] };
